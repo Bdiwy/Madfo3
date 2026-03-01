@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "Madfo3",
-    "slug": "Madfo3",
+    "slug": "madfo3",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -12,9 +12,11 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.madfo3.app"
     },
     "android": {
+      "package": "com.madfo3.app",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
@@ -25,6 +27,11 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "943b3935-54ef-43a3-88eb-259f0892228b"
+      }
     }
   }
 }
